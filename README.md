@@ -129,20 +129,6 @@ print(result)  # Output: "Hello, how are you feeling today?"
 - **Gradient Checkpointing**: Enabled for memory efficiency
 - **Training Time**: ~50-60 minutes on Kaggle P100 GPU
 
-## 📂 Project Structure
-
-```
-Augnito Task/
-├── Data/
-│   └── train.csv                  # Original dataset
-├── temp.ipynb                     # Main notebook with complete pipeline
-├── README.md                      # This file
-└── t5_punctuation_model/          # Trained model outputs (Kaggle)
-    ├── final_model/               # Final trained model
-    ├── checkpoint-214/            # Best checkpoint (epoch 2)
-    └── checkpoint-321/            # Final checkpoint (epoch 3)
-```
-
 ## 🔍 Methodology
 
 1. **Data Preprocessing**
@@ -164,7 +150,6 @@ Augnito Task/
 4. **Evaluation**
    - **Primary**: Punctuation-specific F1 scores (task-focused metric)
    - **Secondary**: BLEU score (text quality preservation)
-   - Exact match accuracy
 
 ## 🎓 Key Findings
 
@@ -193,9 +178,6 @@ Augnito Task/
 - [ ] Create web demo for interactive testing
 - [ ] Deploy model as a service for production use
 
-## 📄 License
-
-This project is for educational/assignment purposes.
 
 ## 👤 Author
 
@@ -213,8 +195,11 @@ This project is for educational/assignment purposes.
 
 ## 📧 Contact
 
-For questions or collaboration opportunities, please reach out through Kaggle profile.
+For questions or collaboration opportunities, please reach out.
+
+**LinkedIn:** [M Dhamodharan](https://www.linkedin.com/in/dhamu2908/)
 
 ---
 
 **Note**: This project demonstrates the effectiveness of transfer learning with T5 for domain-specific NLP tasks. The fine-tuned model successfully captures mental health conversation patterns and restores punctuation with high accuracy.
+
